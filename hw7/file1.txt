@@ -1,0 +1,29 @@
+
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 5.0G      1.5G      3.5G  31% /
+devtmpfs                116.3M         0    116.3M   0% /dev
+#!/bin/bash
+USER="Khizhnyak"
+echo $PWD
+   0 cd /tmp
+   1 vi file1.txt
+   2 ls -la
+   3 df -h | head -n 3 >> file1.txt 
+   4 cat file1.txt 
+   5 ls -la
+   6 chmod 634 file1.txt 
+   7 la -la
+   8 ls -la
+   9 chmod 030 file1.txt 
+  10 ls -la
+  11 touch myfirstbashscript.sh
+  12 ls -la
+  13 chmod +x myfirstbashscript.sh 
+  14 ls -la
+  15 echo '#!/bin/bash' >> myfirstbashscript.sh 
+  16 echo 'USER="Khizhnyak"' >> myfirstbashscript.sh 
+  17 echo 'echo $PWD' >> myfirstbashscript.sh 
+  18 cat myfirstbashscript.sh 
+  19 cat myfirstbashscript.sh  >> file1.txt 
+  20 cat file1.txt 
+  21 history  >> file1.txt 

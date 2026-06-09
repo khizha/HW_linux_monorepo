@@ -1,0 +1,9 @@
+Sat Mar 28 17:16:00 UTC 2026
+Modified with text editor
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 5.0G      1.5G      3.5G  31% /
+   1 df -h / >> homework.txt 
+   2 cat homework.txt 
+   3 history | tail -3 >> homework.txt 
+cron:x:16:16:cron:/var/spool/cron:/sbin/nologin
+11

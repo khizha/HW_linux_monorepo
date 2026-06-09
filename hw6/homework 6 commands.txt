@@ -1,0 +1,8 @@
+ssh ec2-user@linux.itcareerhub.de
+export KHIZHNYAK_VARIABLE="060326-ptm"
+touch /opt/060326-ptm/khizhnyak/.process_management
+date >> /opt/060326-ptm/khizhnyak/.process_management
+echo "Welcome to Amazon server" >> /opt/060326-ptm/khizhnyak/.process_management
+ps -ef | grep "^root" | wc -l >> /opt/060326-ptm/khizhnyak/.process_management
+env | grep "KHIZHNYAK_VARIABLE" >> /opt/060326-ptm/khizhnyak/.process_management
+ps -ef | grep "/usr/sbin/sshd -D" | grep -vw grep | awk '{print "PID "$2 " PPID "$3}' >> /opt/060326-ptm/khizhnyak/.process_management

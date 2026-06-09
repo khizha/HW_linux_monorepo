@@ -1,0 +1,9 @@
+   0 pwd
+   1 mkdir -p /home/user/start/
+   2 echo Start >/home/user/start/1.txt
+   3 date >>/home/user/start/1.txt
+   4 mkdir /opt/task/
+   5 cp /home/user/start/1.txt /opt/task/start.txt
+   6 ls -la / | tail -4 >> /opt/task/start.txt
+   7 export_file /opt/task/start.txt
+   8 history > /opt/task/history.txt && export_file /opt/task/history.txt
